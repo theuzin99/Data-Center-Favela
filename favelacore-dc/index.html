@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Favela Core DC</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+<nav>
+<h1>Favela Core DC</h1>
+<ul>
+<li><a href="#problema">Problema</a></li>
+<li><a href="#solucao">Solução</a></li>
+<li><a href="#simulador">Simulação</a></li>
+</ul>
+</nav>
+
+<div class="hero">
+<h2>Infraestrutura resiliente para comunidades urbanas</h2>
+<p>Micro Data Center sustentável para áreas urbanas densas.</p>
+</div>
+</header>
+
+<section id="problema">
+<h2>Problema</h2>
+<div class="card">
+<p>Comunidades urbanas enfrentam instabilidade elétrica, exclusão digital e calor excessivo.</p>
+</div>
+</section>
+
+<section id="solucao">
+<h2>Solução</h2>
+<div class="card">
+<p>Arquitetura modular vertical com energia solar, UPS, segurança em camadas e Edge Computing.</p>
+</div>
+</section>
+
+<section id="simulador">
+<h2>Simulação de PUE</h2>
+
+<input type="number" id="energia" placeholder="Energia Total (kW)">
+<input type="number" id="ti" placeholder="Energia TI (kW)">
+<button onclick="calcularPUE()">Calcular</button>
+
+<h3 id="resultado"></h3>
+</section>
+
+<footer>
+<p>Favela Core DC - 2026</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
